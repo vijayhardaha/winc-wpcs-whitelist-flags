@@ -11,9 +11,29 @@ No external programs are started and no permissions are requested.
 
 ## Install
 
-- **Git URL:** in Winc, open **Settings → Plugins → Installed → Add Plugin → Install from Git URL** and enter `https://github.com/vijayhardaha/vscode-wpcs-whitelist-flags`. Then enable the plugin under **Installed**.
-- **ZIP archive:** run `winc plugin pack plugins/wpcs-whitelist-flags` from the repository root, then choose **Add Plugin → Choose ZIP Archive** and select the generated ZIP.
-- **Local folder:** choose **Add Plugin → Load Development Plugin** and select this plugin folder (`plugins/wpcs-whitelist-flags`).
+### From the GitHub repository
+
+1. In Winc, open **Settings → Plugins → Installed → Add Plugin → Install from Git URL**.
+2. Enter `https://github.com/vijayhardaha/winc-wpcs-whitelist-flags`.
+3. Winc finds the plugin under `plugins/wpcs-whitelist-flags`; install it and enable **WPCS Whitelist Flags** under **Installed**.
+
+Git URL installs require Winc 0.2.720 or later and check for updates on the repository's default branch.
+
+### Clone and load as a development plugin
+
+1. Clone the repository:
+
+   ```sh
+   git clone https://github.com/vijayhardaha/winc-wpcs-whitelist-flags.git
+   ```
+
+2. In Winc, open **Settings → Plugins → Installed → Add Plugin → Load Development Plugin**.
+3. Select the cloned repository root, its `plugins/` folder, or `plugins/wpcs-whitelist-flags`.
+4. Enable **WPCS Whitelist Flags** under **Installed**. Changes to the plugin folder load live while you edit.
+
+### From a ZIP archive
+
+Run `winc plugin pack plugins/wpcs-whitelist-flags` from the repository root, then choose **Add Plugin → Choose ZIP Archive** and select the generated ZIP.
 
 ## Usage
 
@@ -68,4 +88,6 @@ Snippets are also available through **Insert Snippet…** (`⌘J` on macOS, `Ctr
 
 ## License
 
-[Licensed under GPLv3](LICENSE). Originally developed by [Claudio Sanches](https://github.com/claudiosanches/vscode-wpcs-whitelist-flags) and maintained by [Vijay Hardaha](https://pph.me/vijayhardaha).
+[Licensed under GPLv3](LICENSE).
+
+This Winc plugin is developed from the [VS Code version of WPCS Whitelist Flags](https://github.com/vijayhardaha/vscode-wpcs-whitelist-flags).
