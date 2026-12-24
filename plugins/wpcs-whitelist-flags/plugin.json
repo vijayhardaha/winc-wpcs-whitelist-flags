@@ -1,0 +1,19 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "vijayhardaha.wpcs-whitelist-flags",
+  "name": "WPCS Whitelist Flags",
+  "version": "1.2.3",
+  "winc": ">=0.2.713",
+  "license": "GPL-3.0-only",
+  "description": "A collection of 30+ snippets for WordPress Coding Standards (WPCS) whitelist flags. Quickly add // phpcs:ignore comments for security, database, naming conventions, and more. Compatible with WordPressCS 3.0.0+.",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "php",
+        "path": "snippets/php.json"
+      }
+    ]
+  }
+}
