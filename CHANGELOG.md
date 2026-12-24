@@ -1,0 +1,1 @@
+plugins/wpcs-whitelist-flags/CHANGELOG.md
