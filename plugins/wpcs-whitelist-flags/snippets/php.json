@@ -1,9 +1,5 @@
 {
-  "WPCS: Ignore ok": {
-    "prefix": "wpcs_ignore",
-    "body": "// phpcs:ignore",
-    "description": "Ignore all phpcs rules."
-  },
+  "WPCS: Ignore ok": { "prefix": "wpcs_ignore", "body": "// phpcs:ignore", "description": "Ignore all phpcs rules." },
   "WPCS: CSRF missing ok": {
     "prefix": "wpcs_csrf_missing",
     "body": "// phpcs:ignore WordPress.Security.NonceVerification.Missing",
